@@ -1,0 +1,23 @@
+{
+	"credit": "Designed by ThDilos, for SOTN2 Fox Guardian Origin",
+
+	"parent": "minecraft:block/purple_wool",
+	"textures": {
+		"layer0": "minecraft:block/purple_wool"
+	},
+
+	"overrides": [
+		{
+			"predicate": {
+				"custom_model_data": 10001
+			},
+			"model": "thorigins3/headrunes/rune_of_eona"
+		},
+		{
+			"predicate": {
+				"custom_model_data": 10005
+			},
+			"model": "thorigins3/ravenrunes/glide_rune"
+		}
+	]
+}

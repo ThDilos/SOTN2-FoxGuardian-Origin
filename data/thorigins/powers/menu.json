@@ -419,7 +419,7 @@
 					"stack": {
 						"item": "minecraft:blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Head Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]'},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Head Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]'},delete_if_out:1,HideFlags:1,CustomModelData:10000}"
 					}
 				},
 				{
@@ -430,7 +430,7 @@
 					"stack": {
 						"item": "minecraft:orange_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Back Rune\",\"bold\":true,\"italic\":false,\"color\":\"orange\"}]'},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Back Rune\",\"bold\":true,\"italic\":false,\"color\":\"orange\"}]'},delete_if_out:1,HideFlags:1,CustomModelData:10000}"
 					}
 				},
 				{
@@ -441,7 +441,7 @@
 					"stack": {
 						"item": "minecraft:gray_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Leg Rune\",\"bold\":true,\"italic\":false,\"color\":\"gray\"}]'},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Leg Rune\",\"bold\":true,\"italic\":false,\"color\":\"gray\"}]'},delete_if_out:1,HideFlags:1,CustomModelData:10000}"
 					}
 				},
 				{
@@ -452,7 +452,7 @@
 					"stack": {
 						"item": "minecraft:white_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Tail Rune\",\"bold\":true,\"italic\":false,\"color\":\"white\"}]'},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Tail Rune\",\"bold\":true,\"italic\":false,\"color\":\"white\"}]'},delete_if_out:1,HideFlags:1,CustomModelData:10000}"
 					}
 				},
 				{
@@ -463,7 +463,7 @@
 					"stack": {
 						"item": "minecraft:black_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Raven Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]'},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Raven Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]'},delete_if_out:1,HideFlags:1,CustomModelData:10000}"
 					}
 				}
 			]
@@ -502,7 +502,7 @@
 					"stack": {
 						"item": "minecraft:light_blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Spirit Jump Rune\",\"bold\":true,\"italic\":false,\"color\":\"blue\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to Spirit Jump while in the air.\"}]','[\"\"]','[{\"text\":\"Runes of Aetlyena\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Spirit Jump Rune\",\"bold\":true,\"italic\":false,\"color\":\"blue\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to Spirit Jump while in the air.\"}]','[\"\"]','[{\"text\":\"Runes of Aetlyena\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10001}"
 					}
 				},
 				{
@@ -513,7 +513,7 @@
 					"stack": {
 						"item": "minecraft:blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Fox Dash Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Grants the ability to Dash.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Fox Dash Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Grants the ability to Dash.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10001}"
 					}
 				},
 				{
@@ -524,7 +524,7 @@
 					"stack": {
 						"item": "minecraft:yellow_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Ram Dash Rune\",\"bold\":true,\"italic\":false,\"color\":\"yellow\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to Dash long distances with a long cooldown and high energy cost.\"}]','[\"\"]','[{\"text\":\"Runes of Eres\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Ram Dash Rune\",\"bold\":true,\"italic\":false,\"color\":\"yellow\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to Dash long distances with a long cooldown and high energy cost.\"}]','[\"\"]','[{\"text\":\"Runes of Eres\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10001}"
 					}
 				},
 				{
@@ -535,7 +535,7 @@
 					"stack": {
 						"item": "minecraft:gray_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Wolf Dash Rune\",\"bold\":true,\"italic\":false,\"color\":\"gray\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to Dash short distances with a short cooldown.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Wolf Dash Rune\",\"bold\":true,\"italic\":false,\"color\":\"gray\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to Dash short distances with a short cooldown.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10001}"
 					}
 				},
 				{
@@ -546,7 +546,7 @@
 					"stack": {
 						"item": "minecraft:purple_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of Éona\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]',Lore:['[\"\",{\"text\":\"Gain 4 Extra Maximum Health Points.\"}]','[{\"text\":\"Double the healing effect from all sources.\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of Éona\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]',Lore:['[\"\",{\"text\":\"Gain 4 Extra Maximum Health Points.\"}]','[{\"text\":\"Double the healing effect from all sources.\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10001}"
 					}
 				},
 				{
@@ -680,7 +680,7 @@
 					"stack": {
 						"item": "minecraft:light_blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Wisp Rune\",\"bold\":true,\"italic\":false,\"color\":\"blue\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to become a wisp to scout surrounding area.\"}]','[\"\"]','[{\"text\":\"Runes of Aetlyena\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Wisp Rune\",\"bold\":true,\"italic\":false,\"color\":\"blue\"}]',Lore:['[\"\",{\"text\":\"Grants the ability to become a wisp to scout surrounding area.\"}]','[\"\"]','[{\"text\":\"Runes of Aetlyena\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10002}"
 					}
 				},
 				{
@@ -691,7 +691,7 @@
 					"stack": {
 						"item": "minecraft:blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Spirit Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Grants the ability to become a Spirit Fox.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Spirit Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Grants the ability to become a Spirit Fox.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10002}"
 					}
 				},
 				{
@@ -702,7 +702,7 @@
 					"stack": {
 						"item": "minecraft:yellow_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Storm Cloak Rune\",\"bold\":true,\"italic\":false,\"color\":\"yellow\"}]',Lore:['[\"\",{\"text\":\"Lightning restores Spirit Energy.\"}]','[{\"text\":\"Reduced damage from lightning.\"}]','[\"\"]','[{\"text\":\"Runes of Eres\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Storm Cloak Rune\",\"bold\":true,\"italic\":false,\"color\":\"yellow\"}]',Lore:['[\"\",{\"text\":\"Lightning restores Spirit Energy.\"}]','[{\"text\":\"Reduced damage from lightning.\"}]','[\"\"]','[{\"text\":\"Runes of Eres\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10002}"
 					}
 				},
 				{
@@ -713,7 +713,7 @@
 					"stack": {
 						"item": "minecraft:white_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Flame Cloak Rune\",\"bold\":true,\"italic\":false,\"color\":\"gold\"}]',Lore:['[\"\",{\"text\":\"Reduced fire damage and burn duration.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Flame Cloak Rune\",\"bold\":true,\"italic\":false,\"color\":\"gold\"}]',Lore:['[\"\",{\"text\":\"Reduced fire damage and burn duration.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10002}"
 					}
 				},
 				{
@@ -724,7 +724,7 @@
 					"stack": {
 						"item": "minecraft:red_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Bright Heart Rune\",\"bold\":true,\"italic\":false,\"color\":\"red\"}]',Lore:['[\"\",{\"text\":\"Immunity against negative potion effects.\"}]','[{\"text\":\"Immunity against Magic Damage.\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Bright Heart Rune\",\"bold\":true,\"italic\":false,\"color\":\"red\"}]',Lore:['[\"\",{\"text\":\"Immunity against negative potion effects.\"}]','[{\"text\":\"Immunity against Magic Damage.\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10002}"
 					}
 				},
 				{
@@ -856,9 +856,9 @@
 					"power": "*:*_inv",
 					"slot": "container.0",
 					"stack": {
-						"item": "minecraft:blue_wool",
+						"item": "minecraft:light_blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Feather Fall Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Gain immunity against fall damage.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Ice Walker Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[\"\",{\"text\":\"Walk on slippery surfaces.\"}]','[\"\"]','[{\"text\":\"Runes of Aetlyena\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10006}"
 					}
 				},
 				{
@@ -867,9 +867,9 @@
 					"power": "*:*_inv",
 					"slot": "container.1",
 					"stack": {
-						"item": "minecraft:brown_wool",
+						"item": "minecraft:blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Thorn Walker Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_green\"}]',Lore:['[{\"text\":\"Use Spirit Energy to prevent pricking damage.\"}]','[\"\"]','[{\"text\":\"Runes of Oto-Oksu\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Feather Fall Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Gain immunity against fall damage.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10003}"
 					}
 				},
 				{
@@ -878,9 +878,9 @@
 					"power": "*:*_inv",
 					"slot": "container.2",
 					"stack": {
-						"item": "minecraft:yellow_wool",
+						"item": "minecraft:brown_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Spirit Sprint Rune\",\"bold\":true,\"italic\":false,\"color\":\"yellow\"}]',Lore:['[{\"text\":\"Double tap Sprint to Sprint even faster.\"}]','[\"\"]','[{\"text\":\"Runes of Eres\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Thorn Walker Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_green\"}]',Lore:['[{\"text\":\"Use Spirit Energy to prevent pricking damage.\"}]','[\"\"]','[{\"text\":\"Runes of Oto-Oksu\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10003}"
 					}
 				},
 				{
@@ -889,9 +889,9 @@
 					"power": "*:*_inv",
 					"slot": "container.3",
 					"stack": {
-						"item": "minecraft:light_blue_wool",
+						"item": "minecraft:yellow_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of the Drowned\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[\"\",{\"text\":\"Sink instead of swim.\"}]','[{\"text\":\"Able to breathe under water.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Spirit Sprint Rune\",\"bold\":true,\"italic\":false,\"color\":\"yellow\"}]',Lore:['[{\"text\":\"Double tap Sprint to Sprint even faster.\"}]','[\"\"]','[{\"text\":\"Runes of Eres\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10003}"
 					}
 				},
 				{
@@ -900,9 +900,9 @@
 					"power": "*:*_inv",
 					"slot": "container.4",
 					"stack": {
-						"item": "minecraft:gray_wool",
+						"item": "minecraft:light_blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Lava Walker Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_red\"}]',Lore:['[{\"text\":\"Immune to damage from standing on scorching floor.\"}]','[{\"text\":\"Immune to damage from Lava.\"}]','[{\"text\":\"Able to walk on Lava.\"}]','[\"\"]','[{\"text\":\"Runes of Otamatak\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of the Drowned\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[\"\",{\"text\":\"Sink instead of swim.\"}]','[{\"text\":\"Able to breathe under water.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10003}"
 					}
 				},
 				{
@@ -911,9 +911,20 @@
 					"power": "*:*_inv",
 					"slot": "container.5",
 					"stack": {
+						"item": "minecraft:gray_wool",
+						"amount": 1,
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Lava Walker Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_red\"}]',Lore:['[{\"text\":\"Immune to damage from standing on scorching floor.\"}]','[{\"text\":\"Immune to damage from Lava.\"}]','[{\"text\":\"Able to walk on Lava.\"}]','[\"\"]','[{\"text\":\"Runes of Otamatak\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10003}"
+					}
+				},
+				{
+					"type": "origins:replace_inventory",
+					"inventory_type": "power",
+					"power": "*:*_inv",
+					"slot": "container.6",
+					"stack": {
 						"item": "minecraft:blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Water Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_blue\"}]',Lore:['[\"\",{\"text\":\"Swim much faster.\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Water Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_blue\"}]',Lore:['[\"\",{\"text\":\"Swim much faster.\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10004}"
 					}
 				},
 				{
@@ -1026,6 +1037,24 @@
 									"nbt": "{Enchantments:[{id:infinity,lvl:1}]}"
 								}
 							}
+						},
+						{
+							"condition": {
+								"type": "origins:resource",
+								"resource": "*:leg_runes_rune_id",
+								"compare_to": 7,
+								"comparison": "=="
+							},
+							"action": {
+								"type": "origins:modify_inventory",
+								"inventory_type": "power",
+								"power": "*:*_inv",
+								"slot": "container.6",
+								"item_action": {
+									"type": "origins:merge_nbt",
+									"nbt": "{Enchantments:[{id:infinity,lvl:1}]}"
+								}
+							}
 						}
 					]
 				}
@@ -1065,7 +1094,7 @@
 					"stack": {
 						"item": "minecraft:light_blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of Aetlyena\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[\"\",{\"text\":\"Recover Spirit Energy faster.\"}]','[\"\"]','[{\"text\":\"Runes of Aetlyena\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of Aetlyena\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[\"\",{\"text\":\"Recover Spirit Energy faster.\"}]','[\"\"]','[{\"text\":\"Runes of Aetlyena\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10004}"
 					}
 				},
 				{
@@ -1076,7 +1105,7 @@
 					"stack": {
 						"item": "minecraft:blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Wisp Seeker Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Discover living beings near you when sneaking.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Wisp Seeker Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[{\"text\":\"Discover living beings near you when sneaking.\"}]','[\"\"]','[{\"text\":\"Runes of Yepi\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10005}"
 					}
 				},
 				{
@@ -1087,7 +1116,7 @@
 					"stack": {
 						"item": "minecraft:brown_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of Suffering\",\"bold\":true,\"italic\":false,\"color\":\"dark_red\"}]',Lore:['[\"\",{\"text\":\"Spirit Energy recovers rapidly when Health is critically low.\"}]','[\"\"]','[{\"text\":\"Runes of Oto-Oksu\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Rune of Suffering\",\"bold\":true,\"italic\":false,\"color\":\"dark_red\"}]',Lore:['[\"\",{\"text\":\"Spirit Energy recovers rapidly when Health is critically low.\"}]','[\"\"]','[{\"text\":\"Runes of Oto-Oksu\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10004}"
 					}
 				},
 				{
@@ -1098,7 +1127,7 @@
 					"stack": {
 						"item": "minecraft:light_blue_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Moon Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[\"\",{\"text\":\"Spirit Energy recovers faster at night.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Moon Rune\",\"bold\":true,\"italic\":false,\"color\":\"aqua\"}]',Lore:['[\"\",{\"text\":\"Spirit Energy recovers faster at night.\"}]','[\"\"]','[{\"text\":\"Runes of Okama and Esmir\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10005}"
 					}
 				},
 				{
@@ -1109,7 +1138,7 @@
 					"stack": {
 						"item": "minecraft:gray_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Lore Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]',Lore:['[\"\",{\"text\":\"Able to remove Curse Enchantments in a Grindstone.\"}]','[{\"text\":\"Gain 2x Experience.\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Lore Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]',Lore:['[\"\",{\"text\":\"Able to remove Curse Enchantments in a Grindstone.\"}]','[{\"text\":\"Gain 2x Experience.\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10004}"
 					}
 				},
 				{
@@ -1243,7 +1272,7 @@
 					"stack": {
 						"item": "minecraft:purple_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Glide Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]',Lore:['[\"\",{\"text\":\"Grants Glide ability.\"}]','[\"\"]','[{\"text\":\"Runes of Thought\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Glide Rune\",\"bold\":true,\"italic\":false,\"color\":\"dark_purple\"}]',Lore:['[\"\",{\"text\":\"Grants Glide ability.\"}]','[\"\"]','[{\"text\":\"Runes of Thought\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10005}"
 					}
 				},
 				{
@@ -1254,7 +1283,7 @@
 					"stack": {
 						"item": "minecraft:light_gray_wool",
 						"amount": 1,
-						"tag": "{display:{Name:'[\"\",{\"text\":\"Lift Glide Rune\",\"bold\":true,\"italic\":false,\"color\":\"light_purple\"}]',Lore:['[{\"text\":\"Grants weaker Glide ability but glide upward with Speak.\"}]','[\"\"]','[{\"text\":\"Runes of Thought\"}]']},delete_if_out:1,HideFlags:1}"
+						"tag": "{display:{Name:'[\"\",{\"text\":\"Lift Glide Rune\",\"bold\":true,\"italic\":false,\"color\":\"light_purple\"}]',Lore:['[{\"text\":\"Grants weaker Glide ability but glide upward with Speak.\"}]','[\"\"]','[{\"text\":\"Runes of Thought\"}]']},delete_if_out:1,HideFlags:1,CustomModelData:10005}"
 					}
 				},
 				{
@@ -2301,6 +2330,50 @@
 														]
 													}
 												}
+											},
+											{
+												"condition": {
+													"type": "origins:inventory",
+													"inventory_types": [
+														"power"
+													],
+													"process_mode": "stacks",
+													"power": "*:*_inv",
+													"slot": "container.6",
+													"item_condition": {
+														"type": "origins:empty"
+													}
+												},
+												"action": {
+													"type": "origins:if_else",
+													"condition": {
+														"type": "origins:resource",
+														"resource": "*:leg_runes_rune_id",
+														"compare_to": 7,
+														"comparison": "=="
+													},
+													"if_action": {
+														"type": "origins:change_resource",
+														"resource": "*:leg_runes_rune_id",
+														"change": 0,
+														"operation": "set"
+													},
+													"else_action": {
+														"type": "origins:and",
+														"actions": [
+															{
+																"type": "origins:change_resource",
+																"resource": "*:leg_runes_rune_id",
+																"change": 7,
+																"operation": "set"
+															},
+															{
+																"type": "origins:execute_command",
+																"command": "/playsound minecraft:block.beacon.activate player @s ~ ~ ~ 0.5 2"
+															}
+														]
+													}
+												}
 											}
 										]
 									},
@@ -2317,7 +2390,8 @@
 												"container.2",
 												"container.3",
 												"container.4",
-												"container.5"
+												"container.5",
+												"container.6"
 											],
 											"item_condition": {
 												"type": "origins:empty"
@@ -2337,7 +2411,6 @@
 											"inventory_types": ["power"],
 											"process_mode": "stacks",
 											"slots": [
-												"container.6",
 												"container.7",
 												"container.8",
 												"container.9"

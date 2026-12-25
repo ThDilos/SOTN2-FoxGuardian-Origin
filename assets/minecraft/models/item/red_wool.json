@@ -1,0 +1,17 @@
+{
+	"credit": "Designed by ThDilos, for SOTN2 Fox Guardian Origin",
+
+	"parent": "minecraft:block/red_wool",
+	"textures": {
+		"layer0": "minecraft:block/red_wool"
+	},
+
+	"overrides": [
+		{
+			"predicate": {
+				"custom_model_data": 10002
+			},
+			"model": "thorigins3/backrunes/bright_heart_rune"
+		}
+	]
+}

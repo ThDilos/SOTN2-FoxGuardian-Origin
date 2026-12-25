@@ -1,0 +1,29 @@
+{
+	"credit": "Designed by ThDilos, for SOTN2 Fox Guardian Origin",
+
+	"parent": "minecraft:block/yellow_wool",
+	"textures": {
+		"layer0": "minecraft:block/yellow_wool"
+	},
+
+	"overrides": [
+		{
+			"predicate": {
+				"custom_model_data": 10001
+			},
+			"model": "thorigins3/headrunes/ram_dash_rune"
+		},
+		{
+			"predicate": {
+				"custom_model_data": 10002
+			},
+			"model": "thorigins3/backrunes/storm_cloak_rune"
+		},
+		{
+			"predicate": {
+				"custom_model_data": 10003
+			},
+			"model": "thorigins3/legrunes/spirit_sprint_rune"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"credit": "Designed by ThDilos, for SOTN2 Fox Guardian Origin",
+
+	"parent": "minecraft:block/white_wool",
+	"textures": {
+		"layer0": "minecraft:block/white_wool"
+	},
+
+	"overrides": [
+		{
+			"predicate": {
+				"custom_model_data": 10000
+			},
+			"model": "thorigins3/tailrune"
+		},
+		{
+			"predicate": {
+				"custom_model_data": 10002
+			},
+			"model": "thorigins3/backrunes/flame_cloak_rune"
+		}
+	]
+}

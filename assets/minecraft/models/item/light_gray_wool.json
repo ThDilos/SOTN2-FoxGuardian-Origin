@@ -1,0 +1,17 @@
+{
+	"credit": "Designed by ThDilos, for SOTN2 Fox Guardian Origin",
+
+	"parent": "minecraft:block/light_gray_wool",
+	"textures": {
+		"layer0": "minecraft:block/light_gray_wool"
+	},
+
+	"overrides": [
+		{
+			"predicate": {
+				"custom_model_data": 10005
+			},
+			"model": "thorigins3/ravenrunes/lift_glide_rune"
+		}
+	]
+}

@@ -27,8 +27,15 @@
 			"type": "origins:and",
 			"actions": [
 				{
-					"type": "origins:add_velocity",
-					"y": 0.2
+					"type": "origins:apply_effect",
+					"effect": {
+						"effect": "minecraft:levitation",
+						"amplifier": 255,
+						"duration": 10,
+						"is_ambient": true,
+						"show_icon": false,
+						"show_particles": false
+					}
 				},
 				{
 					"type": "origins:execute_command",
@@ -99,6 +106,10 @@
 				{
 					"type": "origins:set_fall_distance",
 					"fall_distance": 0
+				},
+				{
+					"type": "origins:execute_command",
+					"command": "/execute unless entity @s[nbt={ActiveEffects:[{Id:25,HiddenEffect:{}}]}] run effect clear @s minecraft:levitation"
 				},
 				{
 					"type": "origins:passenger_action",
