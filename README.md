@@ -8,64 +8,70 @@
 <img title="Rune Slot" alt="Rune Slot Menu" src="./images/Origin GUI.png">
 
 This origin features a `Rune Slots` system: The first power allows you to activate different powers via a psudo-inventory menu.
+<details>
+<summary>List of Available Runes</summary>
+<img title="Rune Slot" alt="Rune Slot Menu" src="./images/Rune Slot.png">
 
 <details>
-    <summary>List of Available Runes</summay>
-    <img title="Rune Slot" alt="Rune Slot Menu" src="./images/Rune Slot.png">
-    <details>
-        <summary>- Head Runes</summary>
-        <img title="Head Runes" alt="Head Rune Menu" src="./images/Head Runes.png">
-        1. Spirit Jump Rune
-        2. Fox Dash Rune
-        3. Ram Dash Rune
-        4. Wolf Dash Rune
-        5. Rune of Éona
-    </details>
+<summary>Head Runes</summary>
+<img title="Head Runes" alt="Head Rune Menu" src="./images/Head Runes.png">
 
-    <details>
-        <summary>- Back Runes</summary>
-        <img title="Back Runes" alt="Back Rune Menu" src="./images/Back Runes.png">
-        1. Wisp Rune
-        2. Spirit Rune
-        3. Storm Cloak Rune
-        4. Flame Cloak Rune
-        5. Bright Heart Rune
-    </details>
-
-    <details>
-        <summary>- Leg Runes</summary>
-        <img title="Leg Runes" alt="Leg Rune Menu" src="./images/Leg Runes.png">
-        1. Ice Walker Rune
-        2. Feather Fall Rune
-        3. Thorn Walker Rune
-        4. Spirit Sprint Rune
-        5. Rune of the Drowned
-        6. Lava Walker Rune
-        7. Water Rune
-    </details>
-
-    <details>
-        <summary>- Tail Runes</summary>
-        <img title="Tail Runes" alt="Tail Rune Menu" src="./images/Tail Runes.png">
-        1. Rune of Aetlyena
-        2. Wisp Seeker Rune
-        3. Rune of Suffering
-        4. Moon Rune
-        5. Lore Rune
-    </details>
-
-    <details>
-        <summary>- Raven Runes</summary>
-        <img title="Raven Runes" alt="Raven Rune Menu" src="./images/Raven Runes.png">
-        1. Glide Rune
-        2. Lift Glide Rune
-    </details>
+1. Spirit Jump Rune
+2. Fox Dash Rune
+3. Ram Dash Rune
+4. Wolf Dash Rune
+5. Rune of Éona
 </details>
 
-The **second power** is a passive skill, the buff strengthens as you kill more (up to 20) Ender Dragons.\
-The **third power** is a compact skill that gives you multiple strengths and weakness to simulate a fox. 
+<details>
+<summary>Back Runes</summary>
+<img title="Back Runes" alt="Back Rune Menu" src="./images/Back Runes.png">
+
+1. Wisp Rune
+2. Spirit Rune
+3. Storm Cloak Rune
+4. Flame Cloak Rune
+5. Bright Heart Rune
+</details>
+
+<details>
+<summary>Leg Runes</summary>
+<img title="Leg Runes" alt="Leg Rune Menu" src="./images/Leg Runes.png">
+
+1. Ice Walker Rune
+2. Feather Fall Rune
+3. Thorn Walker Rune
+4. Spirit Sprint Rune
+5. Rune of the Drowned
+6. Lava Walker Rune
+7. Water Rune
+</details>
+
+<details>
+<summary>Tail Runes</summary>
+<img title="Tail Runes" alt="Tail Rune Menu" src="./images/Tail Runes.png">
+
+1. Rune of Aetlyena
+2. Wisp Seeker Rune
+3. Rune of Suffering
+4. Moon Rune
+5. Lore Rune
+</details>
+
+<details>
+<summary>Raven Runes</summary>
+<img title="Raven Runes" alt="Raven Rune Menu" src="./images/Raven Runes.png">
+
+1. Glide Rune
+2. Lift Glide Rune
+</details>
+</details>
 
 Showcase Video of the First power (Rune Slots) on [Youtube](https://www.youtube.com/watch?v=nCPfxdqkXU8)
+
+
+The **second power** is a passive skill, the buff strengthens as you kill more Ender Dragons (up to 20).\
+The **third power** is a compact skill that gives you multiple strengths and weakness to simulate a fox. 
 
 ## Installation
 ### Minecraft Environment Choice
